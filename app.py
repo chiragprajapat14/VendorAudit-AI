@@ -94,15 +94,14 @@ with st.expander("📄 Preview Uploaded Invoice Data", expanded=False):
 
 if st.button("🚀 Run Hybrid AI Audit", type="primary"):
     api_key = os.getenv("GROQ_API_KEY", "").strip()
-if not api_key:
-    try:
-        api_key = st.secrets.get("GROQ_API_KEY", "").strip()
-    except Exception:
-        api_key = ""
+    if not api_key:
+        try:
+            api_key = st.secrets.get("GROQ_API_KEY", "").strip()
+        except Exception:
+            api_key = ""
     if not api_key or not api_key.startswith("gsk_"):
         st.error("❌ Invalid or missing GROQ_API_KEY! Please verify your key in .env or Streamlit Secrets.")
         st.stop()
-
     with st.spinner("🔍 Running Hybrid Retrieval (BM25 + FAISS MMR) on Contract PDF..."):
         bm25_ret, mmr_ret = build_hybrid_retriever(contract_path)
         unique_skus = " ".join(df_invoices["SKU"].astype(str).unique())
