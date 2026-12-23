@@ -1,0 +1,26 @@
+Invoice_ID,PO_Number,SKU,Item_Name,Quantity,Billed_Unit_Price,GST_Percent,Delivery_Delay_Days
+INV-2026-001,PO-901,SKU-101,Enterprise Laptop Pro 16GB,5,62000,18,0
+INV-2026-002,PO-902,SKU-101,Enterprise Laptop Pro 16GB,12,62000,18,0
+INV-2026-003,PO-903,SKU-102,27-inch 4K IPS Monitor,6,24500,18,0
+INV-2026-004,PO-904,SKU-102,27-inch 4K IPS Monitor,4,26500,18,0
+INV-2026-005,PO-905,SKU-103,Wireless Keyboard & Mouse,25,3200,18,0
+INV-2026-006,PO-906,SKU-104,Managed Gigabit Switch 24-Port,3,18000,18,0
+INV-2026-007,PO-907,SKU-105,Cat6A Ethernet Cable Box,10,7500,18,0
+INV-2026-008,PO-908,SKU-106,Enterprise Wi-Fi 6 AP,8,14200,18,0
+INV-2026-009,PO-909,SKU-107,5-Ply Corrugated Box,300,65,12,0
+INV-2026-010,PO-910,SKU-107,5-Ply Corrugated Box,600,65,12,0
+INV-2026-011,PO-911,SKU-108,Industrial BOPP Packing Tape,200,45,18,0
+INV-2026-012,PO-912,SKU-109,Thermal Barcode Label Roll,50,320,18,0
+INV-2026-013,PO-913,SKU-110,Intra-State Pallet Freight,4,4500,12,0
+INV-2026-014,PO-914,SKU-111,Express Air Cargo Delivery,2,11000,18,3
+INV-2026-015,PO-915,SKU-112,Cloud Backup Storage 1TB,15,2800,18,0
+INV-2026-016,PO-916,SKU-113,Endpoint Security Antivirus,100,1150,18,0
+INV-2026-017,PO-917,SKU-114,ERP Analytics User License,20,4500,18,0
+INV-2026-018,PO-918,SKU-999,Unapproved Consultation Fee,1,25000,18,0
+INV-2026-019,PO-919,SKU-101,Enterprise Laptop Pro 16GB,2,62000,18,0
+INV-2026-020,PO-920,SKU-104,Managed Gigabit Switch 24-Port,5,18000,18,0
+INV-2026-021,PO-921,SKU-107,5-Ply Corrugated Box,450,65,12,0
+INV-2026-022,PO-922,SKU-109,Thermal Barcode Label Roll,30,320,12,0
+INV-2026-023,PO-923,SKU-112,Cloud Backup Storage 1TB,10,2800,18,0
+INV-2026-024,PO-924,SKU-113,Endpoint Security Antivirus,50,1150,18,0
+INV-2026-025,PO-925,SKU-110,Intra-State Pallet Freight,6,4500,12,0
